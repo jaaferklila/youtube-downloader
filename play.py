@@ -71,7 +71,14 @@ def download_single_videos():
 
 if __name__ == "__main__":
     print("==== YouTube Downloader ====")
-    choice = input("Do you want to download a playlist or single videos? (playlist/single): ").strip().lower()
+    print("Choose what you want to download:")
+    print("  - Type 'playlist' to download one or more YouTube playlists.")
+    print("  - Type 'single' to download one or more individual YouTube videos.")
+
+    choice = input("Enter your choice (playlist/single): ").strip().lower()
+
+    
+
 
     if choice == "playlist":
         download_playlists()
